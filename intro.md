@@ -4,7 +4,7 @@ Biosciences · University of Exeter · [ORCID](https://orcid.org/0000-0002-3010-
 
 I study the evolution and diversity of microbes associated with plants. Much of my work asks how the names given to bacterial isolates relate to their genome sequences and the crops from which they were collected.
 
-A good place to start is our work on [historical culture collection records](https://github.com/davidjstudholme/ncppb-xanthomonas-identification). For a published example of how genome comparisons can change classification, see our [study of 20 pathovars](https://doi.org/10.3390/taxonomy3010003).
+In the [National Collection of Plant Pathogenic Bacteria](https://github.com/davidjstudholme/ncppb-xanthomonas-identification), we use genome sequences to revisit the identities of strains collected decades ago. In a related study, we [proposed moving 20 pathovars from *Xanthomonas campestris* to *Xanthomonas euvesicatoria*](https://doi.org/10.3390/taxonomy3010003).
 
 ## Selected research and teaching resources
 

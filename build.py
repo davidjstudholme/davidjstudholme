@@ -14,6 +14,7 @@ def render(full):
         lines = ["# Research catalogue", "",
                  f"[Back to my profile]({ROOT}davidjstudholme) · [Download the project table]({ROOT}davidjstudholme/raw/main/projects.tsv) · [Publication record](https://orcid.org/0000-0002-3010-6637)", "",
                  "This index covers research and teaching repositories. Follow project titles for methods and provenance. For reuse, check the licence of each resource and cite the paper, dataset or archived version you used. A dash indicates that no separate link is listed."]
+        lines.extend(["", "## Collaborative projects", "", "[Xanthomonas Threats](https://bacterialplantdiseases.uk/xanthomonas-threats/) · [Publications and other outputs](https://bacterialplantdiseases.uk/xanthomonas-threats-project-outputs/)", "", f"The project team also developed PhytoBacExplorer. See the [taxon curation repository]({ROOT}phytobacexplorer-curation) for the bacterial taxa covered."])
     else:
         lines = [Path("intro.md").read_text(encoding="utf8").rstrip()]
     selected = [r for r in rows if full or r["featured"] == "yes"]

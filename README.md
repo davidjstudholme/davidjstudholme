@@ -1,14 +1,17 @@
 # David J. Studholme
 
-Biosciences · University of Exeter · [ORCID](https://orcid.org/0000-0002-3010-6637) · [Publications on PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=0000-0002-3010-6637%5Bauid%5D)
+Associate Professor in Biosciences · [University of Exeter](https://biosciences.exeter.ac.uk/people/profile/index.php?username=djs217)  
+[ORCID](https://orcid.org/0000-0002-3010-6637) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=0000-0002-3010-6637%5Bauid%5D) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
 
-I study the evolution and diversity of microbes associated with plants. Much of my work asks how the names given to bacterial isolates relate to their genome sequences and the crops from which they were collected.
+I use genome sequences to study how microbes evolve and how plant diseases emerge. My interest in managing and comparing biological sequences goes back to my work on the Pfam and InterPro databases at the Wellcome Trust Sanger Institute.
 
-In the [National Collection of Plant Pathogenic Bacteria](https://github.com/davidjstudholme/ncppb-xanthomonas-identification), we use genome sequences to revisit the identities of strains collected decades ago. In a related study, we [proposed moving 20 pathovars from *Xanthomonas campestris* to *Xanthomonas euvesicatoria*](https://doi.org/10.3390/taxonomy3010003).
+One question I keep returning to is how well the names given to bacteria decades ago reflect their evolutionary relationships. We’re revisiting historical identifications in the [National Collection of Plant Pathogenic Bacteria](https://github.com/davidjstudholme/ncppb-xanthomonas-identification). In a related study, we [proposed transferring 20 pathovars](https://doi.org/10.3390/taxonomy3010003) from *Xanthomonas campestris* to *Xanthomonas euvesicatoria*.
+
+I want other researchers to be able to trace a published result back to the samples, sequence data and analysis that produced it. These repositories bring together methods, accession numbers and research materials from collaborations with colleagues and students.
 
 ## Selected research and teaching resources
 
-Project titles link to GitHub. BioProject accessions lead to NCBI records for selected datasets. See the project READMEs for strain records, methods and assembly versions.
+Follow a project title for methods and analysis files. The [full catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md) also covers historical datasets, software and archived releases.
 
 ### Taxonomy
 
@@ -16,28 +19,34 @@ Project titles link to GitHub. BioProject accessions lead to NCBI records for se
 |---|---|
 | [Reassessing historical *Xanthomonas* identifications in the UK National Collection of Plant Pathogenic Bacteria (NCPPB)](https://github.com/davidjstudholme/ncppb-xanthomonas-identification) | [PRJNA1129555](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1129555) |
 | [Proposed transfer of 20 pathovars to *X. euvesicatoria*](https://github.com/davidjstudholme/phylogenomics-xanthomonas-2) | [Paper](https://doi.org/10.3390/taxonomy3010003) |
-| [Ten *Xanthomonas* draft genomes in phylogenetic context](https://github.com/davidjstudholme/phylogenomics-xanthomonas-1) | [Paper](https://doi.org/10.1099/acmi.0.000532.v3) |
 | [Genome coverage of bacteria on the UK Plant Health Risk Register](https://github.com/davidjstudholme/phrr-bacterial-genome-sequencing) | [Paper](https://doi.org/10.1099/acmi.0.001085.v3) |
+| [NCPPB *Pseudomonas* records and genome availability](https://github.com/davidjstudholme/pseudomonas-ncppb-sequencing) | [PRJNA1437286](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1437286) |
+| [Genome quality in the *Ralstonia solanacearum* species complex](https://github.com/davidjstudholme/ralstonia) | — |
+
+### Genome evolution
+
+| Project | Resources |
+|---|---|
+| [Phage-associated sequences and mobile genetic elements in *Xanthomonas*](https://github.com/davidjstudholme/xanthomonas-phage-survey) | — |
+| [Type III secretion and effector annotations in *X. campestris* pv. *campestris*](https://github.com/davidjstudholme/xcc-t3ss-effector-census) | — |
 
 ### Crop diseases
 
 | Project | Resources |
 |---|---|
 | [Black rot of brassicas in Serbia · 61 isolates in the original study](https://github.com/davidjstudholme/xanthomonas-campestris-serbia) | [Paper](https://doi.org/10.1099/acmi.0.000870.v3) · [PRJNA985555](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA985555) |
-| [Resistance to black rot in *Brassica* · phylogeny of 14 isolates](https://github.com/davidjstudholme/greer-et-al-xcc-phylogeny) | [Paper](https://doi.org/10.1111/ppa.70074) |
-| [Bean-associated *Xanthomonas* in Serbia](https://github.com/davidjstudholme/xanthomonas-phaseoli-serbia) | [PRJNA985259](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA985259) |
 | [Pepper-associated *X. euvesicatoria* in Serbia](https://github.com/davidjstudholme/xanthomonas-euvesicatoria-serbia) | [Paper](https://doi.org/10.1099/acmi.0.001138.v4) · [PRJNA985260](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA985260) |
 | [Pepper soft rot in Serbia · *Pectobacterium brasiliense*](https://github.com/davidjstudholme/pectobacterium-from-pepper) | [Accepted article](https://doi.org/10.1099/mgen.0.001954) · [PRJNA1423221](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1423221) |
 | [Banana and enset wilt · alternative assemblies of *X. vasicola* pv. *musacearum*](https://github.com/davidjstudholme/xvm-genome-assembly) | [PRJNA1280879](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1280879) |
-| [Bacterial control of pea downy mildew](https://github.com/davidjstudholme/pea-biocontrol-bacteria) | [Paper](https://doi.org/10.1111/ppa.70095) · [PRJNA1150624](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1150624) |
+| [Blueberry crown gall · *Agrobacterium vacciniicorymbosi*](https://github.com/davidjstudholme/agrobacterium-vacciniicorymbosi) | [Paper](https://doi.org/10.1038/s41598-025-23123-7) · [PRJNA1437147](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1437147) |
+| [Plant growth promotion · *Bacillus velezensis* EU07](https://github.com/davidjstudholme/bacillus-eu07) | [Paper](https://doi.org/10.1099/acmi.0.000762.v3) |
 
 ### Fungi and oomycetes
 
 | Project | Resources |
 |---|---|
 | [*Hyaloperonospora arabidopsidis* · Cala2 and Noks1](https://github.com/davidjstudholme/hpa-genome-assembly) | — |
-| [*Hyaloperonospora crispula* and *Reseda luteola* · RNA sequencing](https://github.com/davidjstudholme/hyaloperonospora-crispula-RNAseq) | Pre-release |
-| [Fusarium wilt of banana · tropical race 4](https://github.com/davidjstudholme/fusarium-tr4-genomics) | — |
+| [Fusarium wilt of banana · tropical race 4](https://github.com/davidjstudholme/fusarium-tr4-genomics) | [Paper](https://doi.org/10.1094/PHYTO-01-22-0034-R) |
 
 ### Environmental genomics
 

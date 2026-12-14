@@ -1,18 +1,32 @@
-theme	repository	project	bioproject	doi	label
-Taxonomy	ncppb-xanthomonas-identification	Reassessing historical *Xanthomonas* identifications in the UK National Collection of Plant Pathogenic Bacteria (NCPPB)	PRJNA1129555		
-Taxonomy	phylogenomics-xanthomonas-2	Proposed transfer of 20 pathovars to *X. euvesicatoria*		10.3390/taxonomy3010003	
-Taxonomy	phylogenomics-xanthomonas-1	Ten *Xanthomonas* draft genomes in phylogenetic context		10.1099/acmi.0.000532.v3	
-Taxonomy	phrr-bacterial-genome-sequencing	Genome coverage of bacteria on the UK Plant Health Risk Register		10.1099/acmi.0.001085.v3	
-Crop diseases	xanthomonas-campestris-serbia	Black rot of brassicas in Serbia · 61 isolates in the original study	PRJNA985555	10.1099/acmi.0.000870.v3	
-Crop diseases	greer-et-al-xcc-phylogeny	Resistance to black rot in *Brassica* · phylogeny of 14 isolates		10.1111/ppa.70074	
-Crop diseases	xanthomonas-phaseoli-serbia	Bean-associated *Xanthomonas* in Serbia	PRJNA985259		
-Crop diseases	xanthomonas-euvesicatoria-serbia	Pepper-associated *X. euvesicatoria* in Serbia	PRJNA985260	10.1099/acmi.0.001138.v4	
-Crop diseases	pectobacterium-from-pepper	Pepper soft rot in Serbia · *Pectobacterium brasiliense*	PRJNA1423221	10.1099/mgen.0.001954	Accepted article
-Crop diseases	xvm-genome-assembly	Banana and enset wilt · alternative assemblies of *X. vasicola* pv. *musacearum*	PRJNA1280879		
-Crop diseases	pea-biocontrol-bacteria	Bacterial control of pea downy mildew	PRJNA1150624	10.1111/ppa.70095	
-Fungi and oomycetes	hpa-genome-assembly	*Hyaloperonospora arabidopsidis* · Cala2 and Noks1			
-Fungi and oomycetes	hyaloperonospora-crispula-RNAseq	*Hyaloperonospora crispula* and *Reseda luteola* · RNA sequencing			Pre-release
-Fungi and oomycetes	fusarium-tr4-genomics	Fusarium wilt of banana · tropical race 4			
-Environmental genomics	vibrio	*Vibrio* in the Teign estuary	PRJNA1453982	10.64898/2026.06.30.735665	Preprint
-Methods and teaching	assembling-bacterial-genomes	Bacterial genome assembly comparisons			
-Methods and teaching	swbio-bioinformatics	SWBio postgraduate bioinformatics practicals			
+theme	repository	project	bioproject	doi	label	zenodo	featured	note
+Taxonomy	ncppb-xanthomonas-identification	Reassessing historical *Xanthomonas* identifications in the UK National Collection of Plant Pathogenic Bacteria (NCPPB)	PRJNA1129555				yes	
+Taxonomy	phylogenomics-xanthomonas-2	Proposed transfer of 20 pathovars to *X. euvesicatoria*		10.3390/taxonomy3010003			yes	
+Taxonomy	phylogenomics-xanthomonas-1	Ten *Xanthomonas* draft genomes in phylogenetic context		10.1099/acmi.0.000532.v3			no	
+Taxonomy	phrr-bacterial-genome-sequencing	Genome coverage of bacteria on the UK Plant Health Risk Register		10.1099/acmi.0.001085.v3			yes	
+Taxonomy	pseudomonas-ncppb-sequencing	NCPPB *Pseudomonas* records and genome availability	PRJNA1437286				yes	The BioProject covers two genomes within a wider metadata census.
+Taxonomy	ralstonia	Genome quality in the *Ralstonia solanacearum* species complex					yes	
+Taxonomy	phytobacexplorer-curation	Taxon curation for PhytoBacExplorer					no	
+Genome evolution	xanthomonas-phage-survey	Phage-associated sequences and mobile genetic elements in *Xanthomonas*					yes	
+Genome evolution	xcc-t3ss-effector-census	Type III secretion and effector annotations in *X. campestris* pv. *campestris*					yes	Historical annotations. Draft assemblies may omit repetitive loci.
+Genome evolution	xci	Historical *X. campestris* records labelled pv. *incanae*					no	Historical label only.
+Genome evolution	xcr	Historical *X. campestris* records labelled pv. *raphani*					no	Historical label only.
+Genome evolution	xopG2	Historical XopG2 study in *X. campestris*					no	
+Crop diseases	xanthomonas-campestris-serbia	Black rot of brassicas in Serbia · 61 isolates in the original study	PRJNA985555	10.1099/acmi.0.000870.v3		13628631	yes	
+Crop diseases	greer-et-al-xcc-phylogeny	Resistance to black rot in *Brassica* · phylogeny of 14 isolates		10.1111/ppa.70074		15713394	no	
+Crop diseases	xanthomonas-phaseoli-serbia	Bean-associated *Xanthomonas* in Serbia	PRJNA985259				no	Historical labels and later identifications are discussed separately.
+Crop diseases	xanthomonas-euvesicatoria-serbia	Pepper-associated *X. euvesicatoria* in Serbia	PRJNA985260	10.1099/acmi.0.001138.v4		18230246	yes	
+Crop diseases	pectobacterium-from-pepper	Pepper soft rot in Serbia · *Pectobacterium brasiliense*	PRJNA1423221	10.1099/mgen.0.001954	Accepted article	25091597	yes	
+Crop diseases	xvm-genome-assembly	Banana and enset wilt · alternative assemblies of *X. vasicola* pv. *musacearum*	PRJNA1280879				yes	Alternative assemblies for comparison with earlier studies.
+Crop diseases	pea-biocontrol-bacteria	Bacterial control of pea downy mildew	PRJNA1150624	10.1111/ppa.70095			no	
+Crop diseases	agrobacterium-vacciniicorymbosi	Blueberry crown gall · *Agrobacterium vacciniicorymbosi*	PRJNA1437147	10.1038/s41598-025-23123-7			yes	BioProject for later assemblies, distinct from the original draft analysis.
+Crop diseases	bacillus-eu07	Plant growth promotion · *Bacillus velezensis* EU07		10.1099/acmi.0.000762.v3		10968102	yes	
+Crop diseases	xanthomonas-arboricola-serbia	*X. arboricola* from Serbia and Montenegro					no	
+Fungi and oomycetes	hpa-genome-assembly	*Hyaloperonospora arabidopsidis* · Cala2 and Noks1					yes	
+Fungi and oomycetes	hyaloperonospora-crispula-RNAseq	*Hyaloperonospora crispula* and *Reseda luteola* · RNA sequencing			Pre-release		no	
+Fungi and oomycetes	fusarium-tr4-genomics	Fusarium wilt of banana · tropical race 4		10.1094/PHYTO-01-22-0034-R			yes	
+Fungi and oomycetes	fusarium-synteny	Chromosome comparisons in banana Fusarium wilt TR4		10.1128/mra.00904-19	Assembly paper		no	
+Environmental genomics	vibrio	*Vibrio* in the Teign estuary	PRJNA1453982	10.64898/2026.06.30.735665	Preprint		yes	
+Methods and teaching	assembling-bacterial-genomes	Bacterial genome assembly comparisons					yes	
+Methods and teaching	swbio-bioinformatics	SWBio postgraduate bioinformatics practicals					yes	
+Methods and teaching	xcc-unicycler-assemblies	Historical *X. campestris* hybrid assemblies					no	
+Methods and teaching	wrapper-scripts-for-genome-assembly	Genome assembly wrapper scripts					no	

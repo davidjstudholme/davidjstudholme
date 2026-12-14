@@ -1,0 +1,20 @@
+name: Review links and ORCID
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 8 1 * *'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare generated pages with committed copies
+        run: |
+          python3 build.py
+          git diff --exit-code -- README.md RESEARCH_CATALOGUE.md
+      - name: Check links and compare public DOIs
+        if: always()
+        run: python3 audit.py

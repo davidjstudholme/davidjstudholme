@@ -8,6 +8,8 @@ This index covers research and teaching repositories. Follow project titles for 
 
 [Xanthomonas Threats](https://bacterialplantdiseases.uk/xanthomonas-threats/) · [Publications and other outputs](https://bacterialplantdiseases.uk/xanthomonas-threats-project-outputs/)
 
+[Sequence datasets and conference posters](https://github.com/davidjstudholme/davidjstudholme/blob/main/XANTHOMONAS_THREATS.md)
+
 The project team also developed PhytoBacExplorer. See the [taxon curation repository](https://github.com/davidjstudholme/phytobacexplorer-curation) for the bacterial taxa covered.
 
 ### Taxonomy

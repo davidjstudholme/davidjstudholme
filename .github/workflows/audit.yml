@@ -14,7 +14,7 @@ jobs:
       - name: Compare generated pages with committed copies
         run: |
           python3 build.py
-          git diff --exit-code -- README.md RESEARCH_CATALOGUE.md
+          git diff --exit-code -- README.md RESEARCH_CATALOGUE.md XANTHOMONAS_THREATS.md
       - name: Check links and compare public DOIs
         if: always()
         run: python3 audit.py

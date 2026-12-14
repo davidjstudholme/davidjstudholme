@@ -42,7 +42,7 @@ def main():
             print(" ", doi, " ".join(public[doi].split()))
     except Exception as e:
         failures.append(f"ORCID lookup failed — {e}")
-    pages = [Path(p).read_text(encoding="utf8") for p in ("README.md", "RESEARCH_CATALOGUE.md")]
+    pages = [Path(p).read_text(encoding="utf8") for p in ("README.md", "RESEARCH_CATALOGUE.md", "XANTHOMONAS_THREATS.md")]
     urls = sorted(set(re.findall(r"\]\((https://[^)]+)\)", "\n".join(pages))))
     with ThreadPoolExecutor(2) as pool:
         failures.extend(filter(None, pool.map(check, urls)))

@@ -19,3 +19,7 @@ Check inaccessible links in a browser before editing. Rate limits, redirects and
 - Preserve the distinction between original published datasets and later reassemblies. Keep accession-level inventories in project repositories.
 - Check new public projects for a clear README, a stable citation and public data links. Link back to the profile and catalogue from active project READMEs. Preserve archived snapshots.
 - Review featured projects periodically to keep the profile concise. For a new publication with no matching repository, retain it on ORCID.
+
+## Xanthomonas Threats
+
+Keep threats.tsv as a historical transcription of Table 1.1, page 19 of the October 2024 final report. Preserve original labels and counts even when current NCBI records differ. Edit poster references in build.py and regenerate XANTHOMONAS_THREATS.md alongside both overview pages. The monthly link audit includes this guide.

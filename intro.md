@@ -7,7 +7,7 @@ I use genome sequences to study how microbes evolve and how plant diseases emerg
 
 One question I keep returning to is how well the names given to bacteria decades ago reflect their evolutionary relationships. We’re revisiting historical identifications in the [National Collection of Plant Pathogenic Bacteria](https://github.com/davidjstudholme/ncppb-xanthomonas-identification). In a related study, we [proposed transferring 20 pathovars](https://doi.org/10.3390/taxonomy3010003) from *Xanthomonas campestris* to *Xanthomonas euvesicatoria*.
 
-As part of the [Xanthomonas Threats](https://bacterialplantdiseases.uk/xanthomonas-threats/) team, I worked with colleagues on the diversity of *Xanthomonas* strains that cause crop diseases. The project also explored resistance to black rot in brassicas.
+As part of the [Xanthomonas Threats](https://bacterialplantdiseases.uk/xanthomonas-threats/) team, I worked with colleagues on the diversity of *Xanthomonas* strains that cause crop diseases. The team reported sequencing 1,011 bacterial genomes across 33 BioProjects. [Explore the sequence datasets and conference posters](https://github.com/davidjstudholme/davidjstudholme/blob/main/XANTHOMONAS_THREATS.md).
 
 I want other researchers to be able to trace a published result back to the samples, sequence data and analysis that produced it. These repositories bring together methods, accession numbers and research materials from collaborations with colleagues and students.
 

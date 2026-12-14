@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [projects.tsv, intro.md, build.py]
+    paths: [projects.tsv, threats.tsv, intro.md, build.py]
 permissions:
   contents: write
 jobs:
@@ -15,7 +15,7 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md RESEARCH_CATALOGUE.md
+          git add README.md RESEARCH_CATALOGUE.md XANTHOMONAS_THREATS.md
           git diff --cached --quiet && exit 0
           git commit -m "Refresh research profile"
           git push
